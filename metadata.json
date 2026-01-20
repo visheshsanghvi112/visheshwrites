@@ -1,0 +1,7 @@
+{
+  "name": "Vishesh Writes: AI Poet",
+  "description": "Generate deep, Instagram-worthy poetic posts with AI-curated quotes and visuals. Features text-to-image, image editing, video animation, and real-time voice collaboration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

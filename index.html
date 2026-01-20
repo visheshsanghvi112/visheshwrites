@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Vishesh Writes | AI Poet Studio</title>
+    <meta name="title" content="Vishesh Writes | AI Poet Studio" />
+    <meta name="description" content="Craft Instagram-worthy poetic masterpieces with AI. Generate deep quotes, cinematic visuals, and animated videos in seconds." />
+    <meta name="keywords" content="AI poetry, Instagram quotes, aesthetic posts, Gemini AI, creative writing, visual storytelling, poet assistant" />
+    <meta name="author" content="Vishesh Writes" />
+    <meta name="theme-color" content="#0f0f11" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vishesh-writes.vercel.app/" />
+    <meta property="og:title" content="Vishesh Writes | AI Poet Studio" />
+    <meta property="og:description" content="Turn your deepest thoughts into immortal art. Create aesthetic posts with AI-curated quotes and visuals." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519681393798-38e43269d877?q=80&w=1200&fit=crop" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://vishesh-writes.vercel.app/" />
+    <meta property="twitter:title" content="Vishesh Writes | AI Poet Studio" />
+    <meta property="twitter:description" content="Turn your deepest thoughts into immortal art. Create aesthetic posts with AI-curated quotes and visuals." />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1519681393798-38e43269d877?q=80&w=1200&fit=crop" />
+
+    <!-- Favicon (SVG Data URI for performance) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236366f1' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 19l7-7 3 3-7 7-3-3z'%3E%3C/path%3E%3Cpath d='M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z'%3E%3C/path%3E%3Cpath d='M2 2l7.586 7.586'%3E%3C/path%3E%3C/svg%3E" />
+
+    <!-- Tailwind CSS (CDN for simplicity) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              dark: {
+                bg: '#0f0f11',
+                surface: '#1a1a1d',
+                border: '#27272a'
+              },
+              light: {
+                bg: '#f8fafc',
+                surface: '#ffffff',
+                border: '#e2e8f0'
+              }
+            },
+            fontFamily: {
+              sans: ['Montserrat', 'sans-serif'],
+              cinzel: ['Cinzel', 'serif'],
+              playfair: ['Playfair Display', 'serif'],
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+      body {
+        background-color: #0f0f11;
+        color: #e2e8f0;
+        font-family: 'Montserrat', sans-serif;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+      html { scroll-behavior: smooth; }
+      ::-webkit-scrollbar { width: 6px; height: 6px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 10px; }
+      ::-webkit-scrollbar-thumb:hover { background: #6b7280; }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2",
+    "vite": "https://esm.sh/vite@^7.3.1"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <!-- Vite Entry Point -->
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
