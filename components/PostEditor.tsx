@@ -4,6 +4,7 @@ import { generateBackgroundImage } from '../services/geminiService';
 
 // Curated "Instagram Worthy" Dark/Moody/Aesthetic Backgrounds (Stable URLs)
 const BACKGROUND_COLLECTION = [
+  // --- ORIGINALS ---
   "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?q=80&w=1080&auto=format&fit=crop", // Moody Clouds
   "https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?q=80&w=1080&auto=format&fit=crop", // Space
   "https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&w=1080&auto=format&fit=crop", // Ripples
@@ -26,6 +27,113 @@ const BACKGROUND_COLLECTION = [
   "https://images.unsplash.com/photo-1531685250784-7569952593d2?q=80&w=1080&auto=format&fit=crop", // Midnight Blue
   "https://images.unsplash.com/photo-1487088678257-3a541e6e3922?q=80&w=1080&auto=format&fit=crop", // Concrete Shadow
   "https://images.unsplash.com/photo-1502425333249-14a013470656?q=80&w=1080&auto=format&fit=crop", // Dark Red
+
+  // --- NATURE & LANDSCAPES ---
+  "https://images.unsplash.com/photo-1519681393798-38e43269d877?q=80&w=1080&auto=format&fit=crop", // Starry Night
+  "https://images.unsplash.com/photo-1476610182048-b716b8518aae?q=80&w=1080&auto=format&fit=crop", // Sun rays in forest
+  "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1080&auto=format&fit=crop", // Calm beach sunset
+  "https://images.unsplash.com/photo-1518495973542-4542c06a5843?q=80&w=1080&auto=format&fit=crop", // Dark Ferns
+  "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?q=80&w=1080&auto=format&fit=crop", // Deep Woods
+  "https://images.unsplash.com/photo-1500964757637-c85e8a162699?q=80&w=1080&auto=format&fit=crop", // Cold Mountain
+  "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?q=80&w=1080&auto=format&fit=crop", // Galaxy/Stars
+  "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=1080&auto=format&fit=crop", // Field at sunset
+  "https://images.unsplash.com/photo-1536733221946-4b6807831d04?q=80&w=1080&auto=format&fit=crop", // Dark Sand
+  "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?q=80&w=1080&auto=format&fit=crop", // Waves Top Down
+  "https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?q=80&w=1080&auto=format&fit=crop", // Bamboo Forest
+  "https://images.unsplash.com/photo-1520699918507-3c3e05c46b90?q=80&w=1080&auto=format&fit=crop", // Snowy Peak
+  "https://images.unsplash.com/photo-1532274402911-5a369e4c4bb5?q=80&w=1080&auto=format&fit=crop", // Grass Macro
+  "https://images.unsplash.com/photo-1477322524744-0eece9dd7964?q=80&w=1080&auto=format&fit=crop", // Blue Coast
+  "https://images.unsplash.com/photo-1502082553048-f009c37129b9?q=80&w=1080&auto=format&fit=crop", // Trees in Mist
+  "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?q=80&w=1080&auto=format&fit=crop", // Sunrise Haze
+  "https://images.unsplash.com/photo-1501854140884-074bf6b24363?q=80&w=1080&auto=format&fit=crop", // Blue Lake
+  "https://images.unsplash.com/photo-1439853949127-fa647821eba0?q=80&w=1080&auto=format&fit=crop", // Mountain Range
+  "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1080&auto=format&fit=crop", // Lonely Hill
+  "https://images.unsplash.com/photo-1426604966848-d7adac402bff?q=80&w=1080&auto=format&fit=crop", // Dark Canyon
+
+  // --- URBAN & NOIR ---
+  "https://images.unsplash.com/photo-1495616811223-4d98c6e9d869?q=80&w=1080&auto=format&fit=crop", // Rainy Glass
+  "https://images.unsplash.com/photo-1514810771018-006637e2e840?q=80&w=1080&auto=format&fit=crop", // Neon Rain
+  "https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?q=80&w=1080&auto=format&fit=crop", // Falling Rain
+  "https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?q=80&w=1080&auto=format&fit=crop", // Vintage Car
+  "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?q=80&w=1080&auto=format&fit=crop", // Alpine Lake
+  "https://images.unsplash.com/photo-1478720568477-152d9b164e63?q=80&w=1080&auto=format&fit=crop", // Street Lights
+  "https://images.unsplash.com/photo-1555685812-4b943f3e9942?q=80&w=1080&auto=format&fit=crop", // Dark Alley
+  "https://images.unsplash.com/photo-1518558997970-4ddc236affcd?q=80&w=1080&auto=format&fit=crop", // City Night
+  "https://images.unsplash.com/photo-1513628253939-010e64ac66cd?q=80&w=1080&auto=format&fit=crop", // Red Bokeh
+  "https://images.unsplash.com/photo-1516550893923-42d28e5677af?q=80&w=1080&auto=format&fit=crop", // Train Station
+  "https://images.unsplash.com/photo-1503342452485-86b7f54527ef?q=80&w=1080&auto=format&fit=crop", // Window Shadow
+  "https://images.unsplash.com/photo-1542259681-d2182c47a552?q=80&w=1080&auto=format&fit=crop", // Urban Shadow
+  "https://images.unsplash.com/photo-1496347646636-ea47f7d6b37b?q=80&w=1080&auto=format&fit=crop", // City Silhouette
+  "https://images.unsplash.com/photo-1550948537-130a1ce83314?q=80&w=1080&auto=format&fit=crop", // Neon Blue
+  "https://images.unsplash.com/photo-1480796927426-f609979314bd?q=80&w=1080&auto=format&fit=crop", // Tokyo Night
+  "https://images.unsplash.com/photo-1504198266287-1659872e6590?q=80&w=1080&auto=format&fit=crop", // Wet Asphalt
+  "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1080&auto=format&fit=crop", // Street Lamp
+  "https://images.unsplash.com/photo-1495536341235-9c5952d7d91e?q=80&w=1080&auto=format&fit=crop", // Abandoned
+  "https://images.unsplash.com/photo-1517260739837-b95d4b8e734b?q=80&w=1080&auto=format&fit=crop", // Black Wall
+  "https://images.unsplash.com/photo-1511447333015-45b65e60f6d5?q=80&w=1080&auto=format&fit=crop", // Purple Haze
+
+  // --- TEXTURES & ABSTRACT ---
+  "https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?q=80&w=1080&auto=format&fit=crop", // Black Stars
+  "https://images.unsplash.com/photo-1604147706283-d7119b5b7b08?q=80&w=1080&auto=format&fit=crop", // Paper Texture
+  "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=1080&auto=format&fit=crop", // Concrete Wall
+  "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080&auto=format&fit=crop", // Glass Bottle
+  "https://images.unsplash.com/photo-1574169208507-84376144848b?q=80&w=1080&auto=format&fit=crop", // Marble
+  "https://images.unsplash.com/photo-1506792006437-256b665541e2?q=80&w=1080&auto=format&fit=crop", // Gold Sparkle
+  "https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?q=80&w=1080&auto=format&fit=crop", // Red Abstract
+  "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?q=80&w=1080&auto=format&fit=crop", // Ink in Water
+  "https://images.unsplash.com/photo-1577083552431-6e5fd01988ec?q=80&w=1080&auto=format&fit=crop", // Dark Silk
+  "https://images.unsplash.com/photo-1541701494587-cb58502866ab?q=80&w=1080&auto=format&fit=crop", // Paint Swirl
+  "https://images.unsplash.com/photo-1550537687-c91070c491ac?q=80&w=1080&auto=format&fit=crop", // Black Geometric
+  "https://images.unsplash.com/photo-1454117096348-7820d7f50209?q=80&w=1080&auto=format&fit=crop", // Wood Grain
+  "https://images.unsplash.com/photo-1502691876148-a84978e59af8?q=80&w=1080&auto=format&fit=crop", // Wooden Wall
+  "https://images.unsplash.com/photo-1516981879613-9f5da904015f?q=80&w=1080&auto=format&fit=crop", // Old Book
+  "https://images.unsplash.com/photo-1464820453369-31060a54be12?q=80&w=1080&auto=format&fit=crop", // Fabric
+  "https://images.unsplash.com/photo-1515462277126-2dd0c162007a?q=80&w=1080&auto=format&fit=crop", // Vintage Paper
+  "https://images.unsplash.com/photo-1519751138087-5bf79df62d5b?q=80&w=1080&auto=format&fit=crop", // Cracked Earth
+  "https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?q=80&w=1080&auto=format&fit=crop", // Gold Bokeh
+  "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?q=80&w=1080&auto=format&fit=crop", // Lens Flare
+  "https://images.unsplash.com/photo-1516541196182-6bdb0516ed27?q=80&w=1080&auto=format&fit=crop", // Dark Flower
+
+  // --- MINIMALIST ---
+  "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1080&auto=format&fit=crop", // White Wall
+  "https://images.unsplash.com/photo-1494548162494-384bba4ab999?q=80&w=1080&auto=format&fit=crop", // Sunrise Gradient
+  "https://images.unsplash.com/photo-1508615039623-a25605d2b022?q=80&w=1080&auto=format&fit=crop", // Clean Gradient
+  "https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=1080&auto=format&fit=crop", // Dark Gradient
+  "https://images.unsplash.com/photo-1557683311-eac922347aa1?q=80&w=1080&auto=format&fit=crop", // Blue Gradient
+  "https://images.unsplash.com/photo-1557683304-673a23048d34?q=80&w=1080&auto=format&fit=crop", // Black Gradient
+  "https://images.unsplash.com/photo-1557682250-33bd709cbe85?q=80&w=1080&auto=format&fit=crop", // Purple Gradient
+  "https://images.unsplash.com/photo-1557682224-5b8590cd1413?q=80&w=1080&auto=format&fit=crop", // Red Gradient
+  "https://images.unsplash.com/photo-1557682260-96773eb01377?q=80&w=1080&auto=format&fit=crop", // Orange Gradient
+  "https://images.unsplash.com/photo-1526040652367-ac003a0475fe?q=80&w=1080&auto=format&fit=crop", // Studio Backdrop
+  "https://images.unsplash.com/photo-1534237710431-e2fc698436d0?q=80&w=1080&auto=format&fit=crop", // Building Corner
+  "https://images.unsplash.com/photo-1470790376778-a9fcd484f043?q=80&w=1080&auto=format&fit=crop", // Simple Sky
+  "https://images.unsplash.com/photo-1507209696998-3c532be9b2b5?q=80&w=1080&auto=format&fit=crop", // Light Bulb
+  "https://images.unsplash.com/photo-1520121401995-928cd50d4e27?q=80&w=1080&auto=format&fit=crop", // Green Leaf
+  "https://images.unsplash.com/photo-1533158326339-b14e1363e12c?q=80&w=1080&auto=format&fit=crop", // Dark Plant
+  "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=1080&auto=format&fit=crop", // Night Sky
+  "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1080&auto=format&fit=crop", // Field Dark
+  "https://images.unsplash.com/photo-1520962889616-a5b85d630565?q=80&w=1080&auto=format&fit=crop", // Shadows
+  "https://images.unsplash.com/photo-1513569143478-959193e92135?q=80&w=1080&auto=format&fit=crop", // Snow Texture
+  "https://images.unsplash.com/photo-1463130456064-004419996d59?q=80&w=1080&auto=format&fit=crop", // Vinyl Record
+
+  // --- MOODY ---
+  "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1080&auto=format&fit=crop", // Cinque Terre Dark
+  "https://images.unsplash.com/photo-1499591934245-40b55745b905?q=80&w=1080&auto=format&fit=crop", // Foggy Boat
+  "https://images.unsplash.com/photo-1504333638930-c8787321eee0?q=80&w=1080&auto=format&fit=crop", // Dark Coffee
+  "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1080&auto=format&fit=crop", // Piano Keys
+  "https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1080&auto=format&fit=crop", // Candle
+  "https://images.unsplash.com/photo-1476990786520-74b77f3f6e1e?q=80&w=1080&auto=format&fit=crop", // Silhouette
+  "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1080&auto=format&fit=crop", // Dark Rose
+  "https://images.unsplash.com/photo-1433086966358-54859d0ed716?q=80&w=1080&auto=format&fit=crop", // Bridge Fog
+  "https://images.unsplash.com/photo-1519046904884-53103b34b271?q=80&w=1080&auto=format&fit=crop", // Dark Hallway
+  "https://images.unsplash.com/photo-1518134066927-1836173d6b04?q=80&w=1080&auto=format&fit=crop", // Dark Architecture
+  "https://images.unsplash.com/photo-1481833761820-0509d3217039?q=80&w=1080&auto=format&fit=crop", // Coffee Shop
+  "https://images.unsplash.com/photo-1461301214746-1e790926d323?q=80&w=1080&auto=format&fit=crop", // Cakes
+  "https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?q=80&w=1080&auto=format&fit=crop", // Dark Bed
+  "https://images.unsplash.com/photo-1507646227500-4d389b0012be?q=80&w=1080&auto=format&fit=crop", // Ink
+  "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?q=80&w=1080&auto=format&fit=crop", // Fog Mountain
+  "https://images.unsplash.com/photo-1519638399535-1b036603ac77?q=80&w=1080&auto=format&fit=crop", // Dark Hands
+  "https://images.unsplash.com/photo-1533227297702-038f8b687b77?q=80&w=1080&auto=format&fit=crop", // Dry Flowers
 ];
 
 const TEXT_COLORS = [
@@ -68,6 +176,7 @@ export const PostEditor: React.FC<PostEditorProps> = ({ initialConfig, onBack, o
     overlayOpacity: initialConfig.overlayOpacity ?? 0.5,
     textColor: initialConfig.textColor || '#ffffff',
     aspectRatio: initialConfig.aspectRatio || AspectRatio.PORTRAIT,
+    showAuthor: initialConfig.showAuthor ?? true,
     watermarkText: initialConfig.watermarkText !== undefined ? initialConfig.watermarkText : '@VisheshWrites',
     watermarkOpacity: initialConfig.watermarkOpacity ?? 0.4,
     watermarkFontSize: initialConfig.watermarkFontSize ?? 24,
@@ -237,13 +346,15 @@ export const PostEditor: React.FC<PostEditorProps> = ({ initialConfig, onBack, o
             ctx.fillText(l.trim(), width / 2, startY + (i * lineHeight));
         });
         
-        // 5. Draw Author
-        ctx.shadowBlur = 0;
-        ctx.font = `400 ${fontSize * 0.6}px "Montserrat"`;
-        ctx.fillStyle = config.textColor; 
-        ctx.globalAlpha = 0.9;
-        ctx.fillText(`— ${config.quote.author}`, width / 2, startY + totalTextHeight + 60);
-        ctx.globalAlpha = 1.0;
+        // 5. Draw Author (Conditionally)
+        if (config.showAuthor) {
+            ctx.shadowBlur = 0;
+            ctx.font = `400 ${fontSize * 0.6}px "Montserrat"`;
+            ctx.fillStyle = config.textColor; 
+            ctx.globalAlpha = 0.9;
+            ctx.fillText(`— ${config.quote.author}`, width / 2, startY + totalTextHeight + 60);
+            ctx.globalAlpha = 1.0;
+        }
 
         // 6. Draw Watermark
         const wmText = config.watermarkText || ""; 
@@ -517,6 +628,17 @@ export const PostEditor: React.FC<PostEditorProps> = ({ initialConfig, onBack, o
                                     />
                                 ))}
                             </div>
+                        </div>
+
+                        {/* Show Author Toggle */}
+                        <div className="flex items-center justify-between mt-2 pt-2 border-t border-gray-200 dark:border-gray-700">
+                            <span className="text-xs text-gray-500 font-semibold">Show Author</span>
+                            <button 
+                                onClick={() => setConfig({...config, showAuthor: !config.showAuthor})}
+                                className={`w-12 h-6 rounded-full p-1 transition-colors duration-300 flex items-center ${config.showAuthor ? 'bg-indigo-600 justify-end' : 'bg-gray-300 dark:bg-gray-600 justify-start'}`}
+                            >
+                                <div className="w-4 h-4 rounded-full bg-white shadow-md" />
+                            </button>
                         </div>
                     </div>
                 </section>

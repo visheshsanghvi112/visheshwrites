@@ -44,6 +44,7 @@ export interface PostConfig {
   fontSize: number;
   overlayOpacity: number;
   textColor: string;
+  showAuthor?: boolean; // New property
   // Watermark Configuration
   watermarkText?: string;
   watermarkOpacity?: number;
